@@ -93,8 +93,6 @@ const revealAnimation = {
    STATS SECTION
 -------------------------------------------------- */
 
-
-
 export function Stats() {
   const [publicStats, setPublicStats] = useState<{
     users: number;
@@ -425,7 +423,7 @@ export function Testimonials() {
             OUR COMMUNITY SAYS
           </p>
 
-          <h2 className="text-4xl leading-tight tracking-[-2px] text-teal-700 sm:text-5xl sm:leading-none sm:tracking-[-3px]">
+          <h2 className="text-4xl leading-tight tracking-[-2px] text-black sm:text-5xl sm:leading-none sm:tracking-[-3px]">
             Small steps.
             <br />
             <em className="font-normal text-[#ac1e44]">Big possibilities.</em>
@@ -466,7 +464,7 @@ export function Testimonials() {
               </div>
 
               {/* Testimonial Quote */}
-              <p className="h-[190px] overflow-y-auto text-[14px] font-bold leading-7 text-[#765361]">
+              <p className="h-[190px] overflow-y-auto text-[14px] leading-7 text-[#765361]">
                 “{testimonial.quote}”
               </p>
 
@@ -536,17 +534,14 @@ export function FaqSection() {
       className={`${wrap} grid gap-10 py-20 sm:py-24 md:grid-cols-2 md:gap-24`}
     >
       <div>
-        <p className="mb-5 text-sm font-extrabold tracking-[2px] text-[#9d536c]">
-          HAVE QUESTIONS?
-        </p>
 
-        <h2 className="text-4xl leading-tight tracking-[-2px] text-teal-700 sm:text-5xl sm:leading-none sm:tracking-[-3px]">
-          Good
-          <em className="font-normal text-[#ac1e44]"> to know.</em>
+        <h2 className="text-4xl leading-tight tracking-[-2px] text-black sm:text-5xl sm:leading-none sm:tracking-[-3px]">
+          Frequently
+          <em className="font-normal text-[#ac1e44]"> asked question?</em>
         </h2>
         <div className="mt-8 flex h-[300px] w-full max-w-[420px] items-center justify-center">
           <img
-            src="./FAQ.png"
+            src="./FAQ.jpeg"
             alt="Frequently asked questions"
             className="h-full w-full object-contain object-center"
           />

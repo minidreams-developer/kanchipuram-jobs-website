@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Kanchipuram Jobs | Find your next opportunity",
+  title: "Kanchipuram Jobs",
   description: "Find local jobs, apply in one tap, and connect with trusted employers in Kanchipuram.",
 };
 
