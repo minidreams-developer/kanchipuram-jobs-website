@@ -2,21 +2,21 @@ import Image from "next/image";
 import { FiStar } from "react-icons/fi";
 import appStoreButton from "../app/assets/Storebutton/appstoreBtn-CXHM3aaZ.svg";
 import playStoreButton from "../app/assets/Storebutton/playstoreBtn-C0Szw4ml.svg";
-
+import { FiMoon } from "react-icons/fi";
 export default function HeroSection() {
   return (
     <section
-  id="top"
-  className="hero-background relative isolate min-h-[720px] overflow-hidden text-white"
-  style={{
-    backgroundImage: "url('/kanchipuram-jobs-hero-2.png')",
-  }}
->
-  {/* Background overlay */}
-  <div className="absolute inset-0 z-0 bg-gradient-to-r from-[#190b12]/30 via-[#190b12]/10 to-[#190b12]/10" />
+      id="top"
+      className="hero-background relative isolate min-h-[720px] overflow-hidden text-white"
+      style={{
+        backgroundImage: "url('/kanchipuram-jobs-hero-2.png')",
+      }}
+    >
+      {/* Background overlay */}
+      <div className="absolute inset-0 z-0 bg-gradient-to-r from-[#190b12]/30 via-[#190b12]/10 to-[#190b12]/10" />
 
-  {/* Bottom overlay */}
-  <div className="absolute inset-x-0 bottom-0 z-0 h-40 bg-gradient-to-t from-black/50 to-transparent" />
+      {/* Bottom overlay */}
+      <div className="absolute inset-x-0 bottom-0 z-0 h-40 bg-gradient-to-t from-black/50 to-transparent" />
 
       {/* Content */}
       <div
@@ -27,8 +27,7 @@ export default function HeroSection() {
         {/* Built for Kanchipuram - Blur to Focus Animation */}
         <div className="hero-focus-badge mb-8">
           <div className="hero-focus-inner">
-            <FiStar className="hero-focus-star" />
-
+            <FiMoon className="hero-focus-moon" />
             <span className="hero-focus-text">BUILT FOR KANCHIPURAM</span>
           </div>
         </div>

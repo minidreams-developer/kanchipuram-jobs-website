@@ -111,7 +111,7 @@ export function Stats() {
     const loadPublicStats = async () => {
       try {
         const response = await fetch(
-          `${process.env.NEXT_PUBLIC_API_URL}/admin-dashboard/public-stats`
+          `${process.env.NEXT_PUBLIC_API_URL}/admin-dashboard/public-stats`,
         );
 
         if (!response.ok) return;
@@ -164,8 +164,7 @@ export function Stats() {
     return () => cancelAnimationFrame(animationFrame);
   }, [publicStats]);
 
-  const formatStat = (value: number) =>
-    value.toLocaleString("en-IN");
+  const formatStat = (value: number) => value.toLocaleString("en-IN");
 
   const statistics = [
     [
@@ -173,16 +172,8 @@ export function Stats() {
       "Recruiters",
       "",
     ],
-    [
-      publicStats ? formatStat(animatedStats.users) : "—",
-      "Job seekers",
-      "",
-    ],
-    [
-      publicStats ? formatStat(animatedStats.jobs) : "—",
-      "Jobs posted",
-      "",
-    ],
+    [publicStats ? formatStat(animatedStats.users) : "—", "Job seekers", ""],
+    [publicStats ? formatStat(animatedStats.jobs) : "—", "Jobs posted", ""],
     ["4.9", "Community rating", "/5"],
   ];
 
@@ -196,9 +187,7 @@ export function Stats() {
               aria-live="off"
             >
               {number}
-              <span className="text-lg text-[#f3c3d0]">
-                {suffix}
-              </span>
+              <span className="text-lg text-[#f3c3d0]">{suffix}</span>
             </strong>
 
             <small className="mt-1 block text-xs text-[#f1c7d3] sm:text-sm">
@@ -464,7 +453,7 @@ export function Testimonials() {
               </div>
 
               {/* Testimonial Quote */}
-              <p className="h-[190px] overflow-y-auto text-[14px] leading-7 text-[#765361]">
+              <p className="h-[190px] overflow-y-auto text-[15px] font-medium leading-7 text-[#593442]">
                 “{testimonial.quote}”
               </p>
 
@@ -534,7 +523,6 @@ export function FaqSection() {
       className={`${wrap} grid gap-10 py-20 sm:py-24 md:grid-cols-2 md:gap-24`}
     >
       <div>
-
         <h2 className="text-4xl leading-tight tracking-[-2px] text-black sm:text-5xl sm:leading-none sm:tracking-[-3px]">
           Frequently
           <em className="font-normal text-[#ac1e44]"> asked question?</em>

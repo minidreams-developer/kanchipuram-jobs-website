@@ -74,19 +74,6 @@ export default function Footer() {
               Terms &amp; Conditions
             </a>
 
-            <a
-              href="/js-privacy-policy"
-              className="transition-colors hover:text-white"
-            >
-              Job Seekers Privacy Policy
-            </a>
-
-            <a
-              href="/recruiter-privacy-policy"
-              className="transition-colors hover:text-white"
-            >
-              Recruiter Privacy Policy
-            </a>
 
             <a
               href="/refund-policy"
