@@ -9,7 +9,7 @@ export default function HeroSection() {
       id="top"
       className="hero-background relative isolate min-h-[720px] overflow-hidden text-white"
       style={{
-        backgroundImage: "url('/kanchipuram-jobs-hero-2.png')",
+        backgroundImage: "url('/kanchipuram-jobs-hero-final.png')",
       }}
     >
       {/* Background overlay */}
@@ -28,7 +28,7 @@ export default function HeroSection() {
         <div className="hero-focus-badge mb-8">
           <div className="hero-focus-inner">
             <FiMoon className="hero-focus-moon" />
-            <span className="hero-focus-text">BUILT FOR KANCHIPURAM</span>
+            <span className="hero-focus-text">Built For Kanchipuram</span>
           </div>
         </div>
 
