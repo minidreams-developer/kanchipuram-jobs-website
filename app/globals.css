@@ -392,6 +392,40 @@ body {
   }
 }
 
+.hero-local-tagline {
+  animation: localTaglineEnter 0.8s ease-out both;
+}
+
+.hero-local-label {
+  font-style: italic;
+  background: linear-gradient(110deg, #fff0f5, #f3c3d0 65%, #e7a4bb);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.hero-local-moon {
+  animation: localMoonFloat 4s ease-in-out infinite;
+  filter: drop-shadow(0 0 6px rgb(243 195 208 / 35%));
+}
+
+@keyframes localTaglineEnter {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes localMoonFloat {
+  0%, 100% { transform: translateY(0) rotate(-12deg); }
+  50% { transform: translateY(-4px) rotate(3deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-local-tagline,
+  .hero-local-moon {
+    animation: none;
+  }
+}
+
 .hero-background {
   /* Keep the source image's aspect ratio instead of stretching it to both axes. */
   background-size: cover;

@@ -135,7 +135,7 @@ export default function Navbar() {
       >
         {/* Logo */}
         <a
-          className="flex shrink-0 items-center justify-self-start -ml-7 sm:-ml-4 lg:ml-0"
+          className="flex shrink-0 items-center justify-self-start"
           href={homeLink}
           onClick={() => setMenuOpen(false)}
         >
@@ -146,8 +146,8 @@ export default function Navbar() {
             height={80}
             className={`object-contain transition-all duration-300 ${
               scrolled || isInnerPage
-                ? "h-[48px] w-[175px] lg:h-[48px] lg:w-[180px]"
-                : "h-[52px] w-[190px] sm:h-[60px] sm:w-[210px] lg:h-[65px] lg:w-[230px]"
+                ? "h-[48px] w-auto"
+                : "h-[52px] w-auto sm:h-[60px] lg:h-[65px]"
             }`}
             priority
           />

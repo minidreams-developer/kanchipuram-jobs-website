@@ -1,8 +1,8 @@
 import Image from "next/image";
-import { FiArrowUpRight, FiStar } from "react-icons/fi";
+import { FiArrowUpRight } from "react-icons/fi";
 import appStoreButton from "../app/assets/Storebutton/appstoreBtn-CXHM3aaZ.svg";
 import playStoreButton from "../app/assets/Storebutton/playstoreBtn-C0Szw4ml.svg";
-import { FaApple, FaGooglePlay } from "react-icons/fa6";
+import { FaApple, FaGooglePlay, FaMoon } from "react-icons/fa6";
 
 export default function Hero() {
   return (
@@ -12,13 +12,13 @@ export default function Hero() {
       style={{ backgroundImage: "url('/GoldenHourattheTempleCampus.png')" }}
     >
       <div className="hero-gradient-animate absolute inset-0 bg-gradient-to-r from-black/80 via-[#180a0f]/50 to-[#ac1e44]/25" />
-      <div className="relative z-10 mx-auto flex min-h-[680px] w-[calc(100%-2rem)] max-w-[1160px] flex-col items-start justify-center sm:w-[calc(100%-4.5rem)]">
-        <p className="mb-[22px] text-[10px] font-extrabold tracking-[2px] text-[#f3c3d0]">
-          <FiStar
+      <div className="relative z-10 mx-auto flex min-h-[680px] w-full max-w-[1760px] flex-col items-start justify-center px-4 sm:px-6 lg:px-16">
+        <p className="hero-local-tagline mb-[22px] flex items-center gap-3 text-[20px] font-medium tracking-[0.5px] text-[#f3c3d0] sm:text-[24px]">
+          <FaMoon
             aria-hidden="true"
-            className="mr-1 inline-block align-[-2px]"
+            className="hero-local-moon shrink-0"
           />
-          BUILT FOR KANCHIPURAM
+          <span className="hero-local-label">Built for Kanchipuram</span>
         </p>
         <h1 className="text-[clamp(44px,5.2vw,72px)] font-bold leading-[.98] tracking-[-3px]">
           Work that moves
