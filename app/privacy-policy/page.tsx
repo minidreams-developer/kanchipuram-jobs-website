@@ -75,19 +75,19 @@ export default function PrivacyPolicy() {
         </div>
 
         {/* TOP NAVIGATION */}
-        <div className="mb-6 flex flex-wrap items-center justify-center gap-3">
+        <div className="mb-6 mx-auto flex w-full max-w-5xl items-center gap-3 rounded-xl bg-[#fff8fa] p-2">
           <a
             href="#job-seeker"
-            className="rounded-full border border-[#ead9de] bg-white px-5 py-3 text-sm font-semibold text-[#ac1e44] shadow-sm transition hover:bg-[#f8e7ec]"
+            className="flex-1 rounded-lg bg-white px-5 py-3 text-center text-sm font-semibold text-[#ac1e44] shadow-sm transition hover:bg-[#f8e7ec]"
           >
-            01. JS – Job Seeker
+       Job Seeker Privacy Policy
           </a>
 
           <a
             href="#recruiter"
-            className="rounded-full border border-[#ead9de] bg-white px-5 py-3 text-sm font-semibold text-[#ac1e44] shadow-sm transition hover:bg-[#f8e7ec]"
+            className="flex-1 rounded-lg border border-[#ead9de] bg-white px-5 py-3 text-center text-sm font-semibold text-[#ac1e44] shadow-sm transition hover:bg-[#f8e7ec]"
           >
-            02. RP – Recruiter
+            Recruiter Privacy Policy
           </a>
         </div>
 
@@ -279,7 +279,7 @@ export default function PrivacyPolicy() {
                 {
                   heading: "Enforcement Actions",
                   content:
-                    "If you violate this Policy, Kanchipuram Jobs reserves the right to: (1) issue a formal warning or temporarily restrict your ability to apply for jobs (2) remove unverified profiles, resumes, or flagged content and (3) permanently suspend or ban your account, block future registrations, and initiate legal action where applicable."
+                    "If you violate this Policy, Kanchipuram Jobs reserves the right to: (1) issue a formal warning or temporarily restrict your ability to apply for jobs (2) remove unverified profiles, resumes, or flagged content and (3) permanently suspend or ban your account, block future registrations, and initiate legal action where applicable.",
                 },
                 {
                   heading: "No Employment Guarantee",
@@ -397,7 +397,7 @@ export default function PrivacyPolicy() {
           <div className="my-12 flex items-center gap-4">
             <div className="h-px flex-1 bg-[#ead9de]" />
             <span className="rounded-full bg-[#f8e7ec] px-4 py-2 text-xs font-bold text-[#ac1e44]">
-            RECRUITER POLICY
+              RECRUITER POLICY
             </span>
             <div className="h-px flex-1 bg-[#ead9de]" />
           </div>
@@ -431,7 +431,13 @@ export default function PrivacyPolicy() {
             </div>
 
             <p className="mb-8 text-sm leading-7 text-[#66515b]">
-             Welcome to Kanchipuram Jobs, a mobile application and web recruitment platform owned and operated by Siva Sakthi Staffing Solutions. By registering a Recruiter or Employer account, posting vacancies, or accessing candidate profiles on Kanchipuram Jobs, you enter into a legally binding electronic agreement with Kanchipuram Jobs and unconditionally accept these Recruiter & Employer Terms, Usage Policy, and Privacy Policy.
+              Welcome to Kanchipuram Jobs, a mobile application and web
+              recruitment platform owned and operated by Siva Sakthi Staffing
+              Solutions. By registering a Recruiter or Employer account, posting
+              vacancies, or accessing candidate profiles on Kanchipuram Jobs,
+              you enter into a legally binding electronic agreement with
+              Kanchipuram Jobs and unconditionally accept these Recruiter &
+              Employer Terms, Usage Policy, and Privacy Policy.
             </p>
 
             <PolicyHeading
@@ -696,7 +702,7 @@ export default function PrivacyPolicy() {
               </h3>
 
               <p className="text-sm leading-7 text-[#593442]">
-                “I [ ] confirm I am an authorized business representative, and I
+                “I confirm I am an authorized business representative, and I
                 have read and agree to the Kanchipuram Jobs Recruiter & Employer
                 Terms, Usage Policy, and Privacy Policy.”
               </p>

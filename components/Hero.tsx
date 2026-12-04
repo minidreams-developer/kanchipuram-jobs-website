@@ -12,11 +12,11 @@ export default function HeroSection() {
         backgroundImage: "url('/kanchipuram-jobs-hero-final.png')",
       }}
     >
-      {/* Background overlay */}
+      {/* Background overlay
       <div className="absolute inset-0 z-0 bg-gradient-to-r from-[#190b12]/30 via-[#190b12]/10 to-[#190b12]/10" />
 
       {/* Bottom overlay */}
-      <div className="absolute inset-x-0 bottom-0 z-0 h-40 bg-gradient-to-t from-black/50 to-transparent" />
+      {/* <div className="absolute inset-x-0 bottom-0 z-0 h-40 bg-gradient-to-t from-black/50 to-transparent" />  */}
 
       {/* Content */}
       <div
