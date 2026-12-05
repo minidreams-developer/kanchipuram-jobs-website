@@ -31,9 +31,9 @@ export default function Footer() {
           </small>
           <a
             className="text-base font-medium transition-colors hover:text-white/80 sm:text-lg"
-            href="mailto:support@kanchipuram.in"
+            href="mailto:support@kanchipuramjobs.com"
           >
-            support@kanchipuram.in
+             support@kanchipuramjobs.com
           </a>
         </div>
 
