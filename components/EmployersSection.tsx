@@ -6,7 +6,7 @@ const benefits = ["Complete company verification before posting", "Reach motivat
 
 export default function EmployersSection() {
   return <section id="for-employers" className="py-24" aria-labelledby="employers-heading">
-    <div className="mx-auto flex min-h-[380px] max-w-[1160px] flex-col justify-between overflow-hidden rounded-lg bg-[#ac1e44] p-10 text-white sm:w-[calc(100%-4.5rem)] md:flex-row md:p-16">
+    <div className="mx-auto flex min-h-[380px] w-[calc(100%-2rem)] max-w-[1760px] flex-col justify-between overflow-hidden rounded-lg bg-[#ac1e44] p-10 text-white sm:w-[calc(100%-4.5rem)] md:flex-row md:p-16 lg:w-full lg:px-16">
       <div>
         <p className="mb-5 text-[10px] font-extrabold tracking-[2px] text-[#f3c3d0]">FOR LOCAL EMPLOYERS</p>
         <h2 id="employers-heading" className="text-5xl leading-none tracking-[-3px]">Find the people<br />who make <em className="font-normal text-[#f3c3d0]">things happen.</em></h2>

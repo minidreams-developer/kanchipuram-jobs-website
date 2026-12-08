@@ -9,7 +9,7 @@ export default function Footer() {
       id="contact"
       className="bg-[#ac1e44] px-0 py-12 font-sans text-white"
     >
-      <div className="mx-auto grid w-[calc(100%-2rem)] max-w-[1160px] gap-6 border-b border-white/25 pb-10 sm:w-[calc(100%-4.5rem)] md:grid-cols-[1.7fr_1fr_1fr] md:gap-8">
+      <div className="mx-auto grid w-[calc(100%-2rem)] gap-6 border-b border-white/25 pb-10 sm:w-[calc(100%-4.5rem)] md:grid-cols-[1.7fr_1fr_1fr] md:gap-8 lg:w-full lg:max-w-[1760px] lg:px-16">
 
         {/* Logo */}
         <Link
@@ -21,7 +21,7 @@ export default function Footer() {
             alt="Kanchipuram Jobs"
             width={260}
             height={82}
-            className="h-[56px] w-[180px] translate-x-0 object-contain sm:h-[62px] sm:w-[200px] md:-translate-x-12"
+            className="h-[56px] w-[180px] translate-x-0 object-contain sm:h-[62px] sm:w-[200px] lg:-translate-x-8"
           />
         </Link>
 
@@ -52,7 +52,7 @@ export default function Footer() {
       </div>
 
       {/* Bottom Footer */}
-      <div className="mx-auto flex w-[calc(100%-2rem)] max-w-[1160px] flex-col justify-between gap-6 pt-6 text-sm text-[#f0becd] sm:w-[calc(100%-4.5rem)] md:flex-row md:items-end">
+      <div className="mx-auto flex w-[calc(100%-2rem)] flex-col justify-between gap-6 pt-6 text-sm text-[#f0becd] sm:w-[calc(100%-4.5rem)] md:flex-row md:items-end lg:w-full lg:max-w-[1760px] lg:px-16">
 
         {/* Copyright */}
         <div className="space-y-4">

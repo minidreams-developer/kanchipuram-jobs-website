@@ -23,15 +23,15 @@ export default function AboutPlatform({ aboutUrl }: { aboutUrl: string }) {
 
   return (
     <section
-      className="border-t border-[#ead9de] bg-white px-4 py-20 sm:px-9 lg:py-28"
+      className="border-t border-[#ead9de] bg-white px-4 py-20 sm:px-9 lg:px-0 lg:py-28"
       id="about"
     >
       <div
         className="
-  mx-auto grid w-full max-w-[1160px]
+  mx-auto grid w-full max-w-[1760px]
   grid-cols-1 items-center
   gap-12
-  lg:grid-cols-2 lg:gap-16
+  lg:grid-cols-2 lg:gap-16 lg:px-16
 "
       >
         <div

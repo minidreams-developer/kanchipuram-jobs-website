@@ -13,8 +13,8 @@ const audiences: Array<{ title: string; description: string; image: StaticImageD
 
 export default function WhyChoose() {
   return (
-    <section className="bg-[#f3f5f6] px-4 py-20 sm:px-8 lg:py-24">
-      <div className="mx-auto max-w-[1320px]">
+    <section className="bg-[#f3f5f6] px-4 py-20 sm:px-8 lg:px-0 lg:py-24">
+      <div className="mx-auto w-full max-w-[1760px] px-4 sm:px-8 lg:px-16">
         <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: false, amount: 0.3 }} transition={{ duration: 0.6 }}>
           <h2 className="text-4xl font-semibold tracking-[-2px] text-black sm:text-5xl">
             Why choose <span className="text-[#AC1E44]">Kanchipuram Jobs?</span>

@@ -53,7 +53,7 @@ export function HowItWorks() {
       className="border-t border-[#dfe2e0] bg-[#f7f8f7] py-24 sm:py-32"
       id="how-it-works"
     >
-      <div className="mx-auto grid w-[calc(100%-2rem)] max-w-[1200px] grid-cols-1 items-center gap-12 md:w-[calc(100%-4.5rem)] md:grid-cols-[minmax(0,522px)_minmax(0,1fr)] md:gap-16 xl:gap-[232px]">
+      <div className="mx-auto grid w-[calc(100%-2rem)] max-w-[1760px] grid-cols-1 items-center gap-12 md:w-[calc(100%-4.5rem)] md:grid-cols-[minmax(0,522px)_minmax(0,1fr)] md:gap-16 xl:gap-[232px] lg:w-full lg:px-16">
         {/* Card */}
         <motion.div
           className="relative grid h-[560px] place-items-center overflow-hidden rounded-[20px] bg-gradient-to-br from-[#1b1a17] via-[#0d0d0c] to-[#050505] sm:h-[566px]"

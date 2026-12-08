@@ -55,7 +55,7 @@ const imageAdjustments: Record<string, ImageAdjustment> = {
 };
 
 const wrap =
-  "mx-auto w-[calc(100%-2rem)] max-w-[1160px] sm:w-[calc(100%-4.5rem)]";
+  "mx-auto w-[calc(100%-2rem)] sm:w-[calc(100%-4.5rem)] lg:w-full lg:max-w-[1760px] lg:px-16";
 
 export default function JobsSection() {
   // Duplicate cards for seamless infinite scrolling

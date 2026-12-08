@@ -45,7 +45,7 @@ export default function RecruitersSection() {
       className="border-t border-[#ead9de] bg-white py-24"
       aria-labelledby="recruiters-heading"
     >
-      <div className="mx-auto grid max-w-[1160px] items-center gap-12 px-5 sm:px-9 lg:grid-cols-[1.1fr_.9fr] lg:gap-20">
+      <div className="mx-auto grid w-full max-w-[1760px] items-center gap-12 px-5 sm:px-9 lg:grid-cols-[1.1fr_.9fr] lg:gap-20 lg:px-16">
         <MotionReveal>
           <p className="mb-5 text-[20px] font-extrabold tracking-[2px] text-[#9d536c]">
             FOR RECRUITERS

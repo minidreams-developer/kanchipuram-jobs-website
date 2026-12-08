@@ -48,8 +48,8 @@ export default function MissionSection() {
   ] as const;
 
   return (
-    <section className="border-t border-[#ead9de] bg-white px-4 py-20 sm:px-9 lg:py-28">
-      <div className="mx-auto grid max-w-[1160px] items-center gap-12 lg:grid-cols-[.9fr_1.1fr] lg:gap-20">
+    <section className="border-t border-[#ead9de] bg-white px-4 py-20 sm:px-9 lg:px-0 lg:py-28">
+      <div className="mx-auto grid w-full max-w-[1760px] items-center gap-12 px-4 sm:px-9 lg:grid-cols-[.9fr_1.1fr] lg:gap-20 lg:px-16">
         <motion.div initial={{ opacity: 0, x: -45 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: false, amount: 0.2 }} transition={{ duration: 0.7 }}>
           <p className="mb-5 text-[20px] font-extrabold tracking-[2px] text-[#9d536c]">OUR MISSION</p>
           <h2 className="text-4xl font-bold leading-[1.05] tracking-[-2px] text-black sm:text-5xl">Making local work <em className="font-normal text-[#ac1e44]">easier to find.</em></h2>

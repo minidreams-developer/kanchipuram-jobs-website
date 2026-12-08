@@ -45,7 +45,7 @@ export default function JobSeekersSection() {
       className="border-t border-[#ead9de] bg-[#fffafb] py-16"
       aria-labelledby="job-seekers-heading"
     >
-      <div className="mx-auto grid max-w-[1160px] grid-cols-1 items-center gap-10 overflow-hidden px-4 sm:px-9 lg:grid-cols-[.9fr_1.1fr] lg:gap-12">
+      <div className="mx-auto grid w-full max-w-[1760px] grid-cols-1 items-center gap-10 overflow-hidden px-4 sm:px-9 lg:grid-cols-[.9fr_1.1fr] lg:gap-12 lg:px-16">
         <MotionReveal>
           <div className="gentle-float relative mx-auto h-[400px] w-full max-w-[300px] overflow-hidden p-1 sm:h-[480px] sm:max-w-[380px] lg:h-[540px] lg:max-w-[440px]">
             {" "}
