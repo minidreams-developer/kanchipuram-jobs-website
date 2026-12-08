@@ -95,13 +95,13 @@ const revealAnimation = {
 
 export function Stats() {
   const [publicStats, setPublicStats] = useState<{
-    users: number;
+    job_seekers: number;
     recruiters: number;
     jobs: number;
   } | null>(null);
 
   const [animatedStats, setAnimatedStats] = useState({
-    users: 0,
+    job_seekers: 0,
     recruiters: 0,
     jobs: 0,
   });
@@ -119,7 +119,7 @@ export function Stats() {
         const data = await response.json();
 
         setPublicStats({
-          users: Number(data.users) || 0,
+          job_seekers: Number(data.job_seekers) || 0,
           recruiters: Number(data.recruiters) || 0,
           jobs: Number(data.jobs) || 0,
         });
@@ -149,7 +149,7 @@ export function Stats() {
       const easedProgress = 1 - Math.pow(1 - progress, 3);
 
       setAnimatedStats({
-        users: Math.floor(publicStats.users * easedProgress),
+        job_seekers: Math.floor(publicStats.job_seekers * easedProgress),
         recruiters: Math.floor(publicStats.recruiters * easedProgress),
         jobs: Math.floor(publicStats.jobs * easedProgress),
       });
@@ -172,7 +172,7 @@ export function Stats() {
       "Recruiters",
       "",
     ],
-    [publicStats ? formatStat(animatedStats.users) : "—", "Job seekers", ""],
+    [publicStats ? formatStat(animatedStats.job_seekers) : "—", "Job seekers", ""],
     [publicStats ? formatStat(animatedStats.jobs) : "—", "Jobs posted", ""],
     ["4.9", "Community rating", "/5"],
   ];

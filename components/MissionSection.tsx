@@ -30,7 +30,7 @@ function Counter({ value, suffix }: { value: string; suffix: string }) {
 }
 
 export default function MissionSection() {
-  const [stats, setStats] = useState<{ users: number; recruiters: number; jobs: number } | null>(null);
+  const [stats, setStats] = useState<{ job_seekers: number; recruiters: number; jobs: number } | null>(null);
 
   useEffect(() => {
     fetch(`${process.env.NEXT_PUBLIC_API_URL}/admin-dashboard/public-stats`)
@@ -44,7 +44,7 @@ export default function MissionSection() {
     [FiBriefcase, format(stats?.jobs), "Jobs posted", ""],
     [FiUsers, format(stats?.recruiters), "Recruiters", ""],
     [FiShield, "4.9", "Community rating", "/5"],
-    [FiStar, format(stats?.users), "Job seekers", ""],
+    [FiStar, format(stats?.job_seekers), "Job seekers", ""],
   ] as const;
 
   return (
