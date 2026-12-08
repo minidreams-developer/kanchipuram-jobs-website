@@ -1,5 +1,6 @@
 
 import Image from "next/image";
+import Link from "next/link";
 import logo from "../app/assets/Kanchipuram Jobs logo/Logo file formats/logo1.png";
 
 export default function Footer() {
@@ -8,21 +9,21 @@ export default function Footer() {
       id="contact"
       className="bg-[#ac1e44] px-0 py-12 font-sans text-white"
     >
-      <div className="mx-auto grid w-[calc(100%-2rem)] max-w-[1160px] gap-8 border-b border-white/25 pb-10 sm:w-[calc(100%-4.5rem)] md:grid-cols-[1.7fr_1fr_1fr] md:gap-10">
+      <div className="mx-auto grid w-[calc(100%-2rem)] max-w-[1160px] gap-6 border-b border-white/25 pb-10 sm:w-[calc(100%-4.5rem)] md:grid-cols-[1.7fr_1fr_1fr] md:gap-8">
 
         {/* Logo */}
-        <a
-          className="flex items-center gap-2.5"
-          href="#top"
+        <Link
+          className="flex items-center justify-center gap-2.5 md:justify-start"
+          href="/"
         >
           <Image
             src={logo}
             alt="Kanchipuram Jobs"
             width={260}
             height={82}
-            className="h-[68px] w-[220px] object-contain sm:h-[76px] sm:w-[250px]"
+            className="h-[56px] w-[180px] translate-x-0 object-contain sm:h-[62px] sm:w-[200px] md:-translate-x-12"
           />
-        </a>
+        </Link>
 
         {/* Contact */}
         <div>
@@ -31,14 +32,14 @@ export default function Footer() {
           </small>
           <a
             className="text-base font-medium transition-colors hover:text-white/80 sm:text-lg"
-            href="mailto:support@kanchipuramjobs.com"
+            href="mailto:support@kanchipuramjobs.in"
           >
-             support@kanchipuramjobs.com
+             support@kanchipuramjobs.in
           </a>
         </div>
 
         {/* Location */}
-        <div>
+        <div className="md:text-right">
           <small className="mb-3 block text-sm font-medium text-[#f1c7d3]">
             Built for Kanchipuram
           </small>
@@ -60,13 +61,13 @@ export default function Footer() {
           </span>
 
           <span className="block">
-            Powered by Sivasakthi Solutions
+            Powered by Sivasakthi Staffing Solutions
           </span>
         </div>
 
         {/* Policies and Credits */}
-        <div className="flex flex-col gap-5 md:items-end">
-          <div className="flex flex-wrap gap-x-5 gap-y-3">
+        <div className="flex w-full flex-col items-start gap-5 md:w-auto md:items-end">
+          <div className="flex w-full flex-wrap justify-start gap-x-5 gap-y-3 md:justify-end">
             <a
               href="/terms-and-conditions"
               className="transition-colors hover:text-white"
