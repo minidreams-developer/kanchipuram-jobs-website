@@ -76,7 +76,7 @@ export default function Footer() {
             </a>
 
             <a
-              href="/job-seeker-privacy-policy"
+              href="/js-privacy-policy"
               className="transition-colors hover:text-white"
             >
               Job Seekers Privacy Policy
