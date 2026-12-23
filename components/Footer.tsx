@@ -13,7 +13,7 @@ export default function Footer() {
 
         {/* Logo */}
         <Link
-          className="flex items-center justify-center gap-2.5 md:justify-start"
+          className="flex items-center justify-start gap-2.5"
           href="/"
         >
           <Image
@@ -21,7 +21,7 @@ export default function Footer() {
             alt="Kanchipuram Jobs"
             width={260}
             height={82}
-            className="h-[56px] w-[180px] translate-x-0 object-contain sm:h-[62px] sm:w-[200px] lg:-translate-x-8"
+            className="h-[56px] w-[180px] translate-x-0 object-contain object-left sm:h-[62px] sm:w-[200px] md:object-center lg:-translate-x-8"
           />
         </Link>
 
@@ -61,7 +61,7 @@ export default function Footer() {
           </span>
 
           <span className="block">
-            Powered by Sivasakthi Staffing Solutions
+            Powered by Siva sakthi Staffing Solutions
           </span>
         </div>
 
