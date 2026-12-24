@@ -78,7 +78,7 @@ export default function RecruitersSection() {
           </div>
           <a
             className="mt-8 inline-flex items-center gap-2 rounded bg-[#ac1e44] px-5 py-3.5 text-sm font-bold text-white"
-            href="#contact"
+            href="/contact"
           >
             Start hiring <FiArrowUpRight aria-hidden="true" />
           </a>

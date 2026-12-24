@@ -2,8 +2,8 @@
 
 import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
+import Link from "next/link";
 import Image from "next/image";
-import ContactForm from "./ContactForm";
 import logo from "../app/assets/Kanchipuram Jobs logo/Logo file formats/Kanchipuram Jobs logo PNG-01.png";
 import {
   FiArrowUpRight,
@@ -21,7 +21,6 @@ export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [activeSection, setActiveSection] = useState("top");
   const [menuOpen, setMenuOpen] = useState(false);
-  const [contactOpen, setContactOpen] = useState(false);
 
   const pathname = usePathname();
   const isInnerPage = pathname !== "/";
@@ -63,12 +62,12 @@ export default function Navbar() {
   }, []);
 
   useEffect(() => {
-    document.body.style.overflow = menuOpen || contactOpen ? "hidden" : "";
+    document.body.style.overflow = menuOpen ? "hidden" : "";
 
     return () => {
       document.body.style.overflow = "";
     };
-  }, [menuOpen, contactOpen]);
+  }, [menuOpen]);
 
   const handleNavClick = (event: React.MouseEvent<HTMLAnchorElement>) => {
     const href = event.currentTarget.getAttribute("href");
@@ -114,11 +113,6 @@ export default function Navbar() {
       icon: FiUsers,
     },
   ];
-
-  const openContact = () => {
-    setMenuOpen(false);
-    setContactOpen(true);
-  };
 
   return (
     <nav
@@ -176,14 +170,13 @@ export default function Navbar() {
           ))}
 
           {/* Contact */}
-          <button
-            type="button"
-            onClick={openContact}
+          <Link
+            href="/contact"
             className="inline-flex shrink-0 items-center gap-2 whitespace-nowrap border-b-2 border-transparent py-2 transition hover:-translate-y-0.5 hover:border-[#ac1e44] hover:text-[#ac1e44]"
           >
             <FiMail size={18} aria-hidden="true" />
             Contact
-          </button>
+          </Link>
         </div>
 
         {/* Download App Button */}
@@ -251,15 +244,15 @@ export default function Navbar() {
               </a>
             ))}
 
-            <button
-              type="button"
-              onClick={openContact}
+            <Link
+              href="/contact"
+              onClick={() => setMenuOpen(false)}
               className="flex w-full items-center gap-3 rounded-2xl px-3 py-4 text-left text-[15px] font-semibold transition-colors hover:bg-[#fff1f5]"
             >
               <FiMail size={19} className="text-[#ac1e44]" />
               Contact
               <FiArrowUpRight size={17} className="ml-auto text-[#b06a80]" />
-            </button>
+            </Link>
 
             {/* Policy Links */}
             <div className="mt-3 border-t border-[#f0e2e6] pt-3">
@@ -299,7 +292,6 @@ export default function Navbar() {
         </>
       )}
 
-      <ContactForm open={contactOpen} onClose={() => setContactOpen(false)} />
     </nav>
   );
 }

@@ -7,9 +7,9 @@ export default function Footer() {
   return (
     <footer
       id="contact"
-      className="bg-[#ac1e44] px-0 py-12 font-sans text-white"
+      className="bg-[#ac1e44] px-0 py-10 font-sans text-white md:py-12"
     >
-      <div className="mx-auto grid w-[calc(100%-2rem)] gap-6 border-b border-white/25 pb-10 sm:w-[calc(100%-4.5rem)] md:grid-cols-[1.7fr_1fr_1fr] md:gap-8 lg:w-full lg:max-w-[1760px] lg:px-16">
+      <div className="mx-auto grid w-[calc(100%-2.5rem)] gap-6 border-b border-white/25 pb-8 sm:w-[calc(100%-4.5rem)] md:grid-cols-[1.7fr_1fr_1fr] md:gap-8 md:pb-10 lg:w-full lg:max-w-[1760px] lg:px-16">
 
         {/* Logo */}
         <Link
@@ -27,11 +27,11 @@ export default function Footer() {
 
         {/* Contact */}
         <div>
-          <small className="mb-3 block text-sm font-medium text-[#f1c7d3]">
+          <small className="mb-2 block text-sm font-medium text-[#f1c7d3] md:mb-3">
             Write to us
           </small>
           <a
-            className="text-base font-medium transition-colors hover:text-white/80 sm:text-lg"
+            className="break-words text-base font-medium transition-colors hover:text-white/80 sm:text-lg"
             href="mailto:support@kanchipuramjobs.in"
           >
              support@kanchipuramjobs.in
@@ -40,7 +40,7 @@ export default function Footer() {
 
         {/* Location */}
         <div className="md:text-right">
-          <small className="mb-3 block text-sm font-medium text-[#f1c7d3]">
+          <small className="mb-2 block text-sm font-medium text-[#f1c7d3] md:mb-3">
             Built for Kanchipuram
           </small>
           <span className="text-base leading-relaxed sm:text-lg">
@@ -52,22 +52,22 @@ export default function Footer() {
       </div>
 
       {/* Bottom Footer */}
-      <div className="mx-auto flex w-[calc(100%-2rem)] flex-col justify-between gap-6 pt-6 text-sm text-[#f0becd] sm:w-[calc(100%-4.5rem)] md:flex-row md:items-end lg:w-full lg:max-w-[1760px] lg:px-16">
+      <div className="mx-auto flex w-[calc(100%-2.5rem)] flex-col justify-between gap-5 pt-6 text-sm leading-relaxed text-[#f0becd] sm:w-[calc(100%-4.5rem)] md:flex-row md:items-end md:gap-6 lg:w-full lg:max-w-[1760px] lg:px-16">
 
         {/* Copyright */}
-        <div className="space-y-4">
+        <div className="space-y-3 md:space-y-4">
           <span className="block font-medium text-white">
             © 2026 Kanchipuram Jobs
           </span>
 
           <span className="block">
-            Powered by Siva sakthi Staffing Solutions
+            Powered by Siva Sakthi Staffing Solutions
           </span>
         </div>
 
         {/* Policies and Credits */}
         <div className="flex w-full flex-col items-start gap-5 md:w-auto md:items-end">
-          <div className="flex w-full flex-wrap justify-start gap-x-5 gap-y-3 md:justify-end">
+          <div className="grid w-full grid-cols-2 items-start gap-x-4 gap-y-3 md:flex md:flex-wrap md:justify-end md:gap-x-5">
             <a
               href="/terms-and-conditions"
               className="transition-colors hover:text-white"
@@ -98,9 +98,11 @@ export default function Footer() {
             </a>
           </div>
 
-          <span>
+          <a>
+
             Designed by ITBoomi
-          </span>
+          </a>
+       
         </div>
       </div>
     </footer>

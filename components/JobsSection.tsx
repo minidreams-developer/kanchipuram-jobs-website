@@ -114,7 +114,7 @@ export default function JobsSection() {
             return (
               <motion.a
                 key={`${category}-${index}`}
-                href="#contact"
+                href="/contact"
                 aria-hidden={index >= categories.length}
                 tabIndex={index >= categories.length ? -1 : 0}
                 whileHover={{ y: -8 }}

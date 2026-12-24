@@ -461,13 +461,18 @@ export default function PrivacyPolicyPage() {
 
                   <div className="mt-3 rounded-2xl bg-[#f8f5f6] p-5">
                     <p>
-                      <strong className="text-[#24151a]">Name:</strong>{" "}
-                      Kolanji
+                      <strong className="text-[#24151a]">Officer:</strong>{" "}
+                        <a
+                        href="mailto:support@kanchipuramjobs.in"
+                        className="font-semibold text-[#AC1E44] hover:underline"
+                      >
+                        Kolanji.K
+                      </a>
                     </p>
-                    <p>
+                    {/* <p>
                       <strong className="text-[#24151a]">Organization:</strong>{" "}
                       Siva Sakthi Staffing Solutions
-                    </p>
+                    </p> */}
                     <p>
                       <strong className="text-[#24151a]">Email:</strong>{" "}
                       <a
@@ -477,12 +482,39 @@ export default function PrivacyPolicyPage() {
                         support@kanchipuramjobs.in
                       </a>
                     </p>
+                       <p>
+                      <strong className="text-[#24151a]">Phone:</strong>{" "}
+                      <a
+                        href="mailto:support@kanchipuramjobs.in"
+                        className="font-semibold text-[#AC1E44] hover:underline"
+                      >
+                        9952949296
+                      </a>
+                    </p>
+                     
+                        <p>
+                      <strong className="text-[#24151a]">Calling hours:</strong>{" "}
+                      <a
+                        href="mailto:support@kanchipuramjobs.in"
+                        className="font-semibold text-[#AC1E44] hover:underline"
+                      >
+                        Monday to Friday, 10:00 AM–5:00 PM
+                      </a>
+                    </p>
+
                     <p>
                       <strong className="text-[#24151a]">
                         Response Timeline:
                       </strong>{" "}
-                      Acknowledgment within 48 hours; resolution within
+                    
+
+                      <a
+                        href="mailto:support@kanchipuramjobs.in"
+                        className="font-semibold text-[#AC1E44] hover:underline"
+                      >
+                          Acknowledgment within 48 hours; resolution within
                       15 days.
+                      </a>
                     </p>
                   </div>
                 </section>
