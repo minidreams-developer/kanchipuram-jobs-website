@@ -530,9 +530,9 @@ export function FaqSection() {
         </h2>
         <div className="mt-8 flex h-[300px] w-full max-w-[420px] items-center justify-center">
           <img
-            src="./FAQ.jpeg"
+            src="./FAQ.png"
             alt="Frequently asked questions"
-            className="h-full w-full object-contain object-center"
+            className="h-full w-full rounded-2xl object-contain object-center"
           />
         </div>
         <Link
