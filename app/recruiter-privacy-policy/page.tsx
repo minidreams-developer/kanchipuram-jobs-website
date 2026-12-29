@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
+import policyImage from "../assets/Allpolicy/Policies3.png";
 import Navbar from "../../components/Navbar";
 import Footer from "../../components/Footer";
 import MotionReveal from "@/components/MotionReveal";
@@ -13,11 +14,15 @@ export default function RecruiterPolicyPage() {
         <MotionReveal>
           <div className="mx-auto max-w-3xl overflow-hidden rounded-3xl bg-white shadow-sm">
             {/* Hero Section */}
-            <div className="relative h-40 overflow-hidden sm:h-52">
+            <div
+              className="relative overflow-hidden"
+              style={{ aspectRatio: `${policyImage.width} / ${policyImage.height}` }}
+            >
               <Image
-                src="/kanchipuram-jobs-hero.png"
+                src={policyImage}
                 alt="Recruiters connecting with talented candidates through Kanchipuram Jobs"
                 fill
+                sizes="(max-width: 768px) 100vw, 768px"
                 className="object-cover"
               />
 

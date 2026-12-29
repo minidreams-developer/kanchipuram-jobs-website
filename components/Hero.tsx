@@ -9,7 +9,7 @@ export default function Hero() {
     <section
       className="relative min-h-[680px] overflow-hidden bg-cover bg-center text-white"
       id="top"
-      style={{ backgroundImage: "url('/GoldenHourattheTempleCampus.png')" }}
+      style={{ backgroundImage: "url('/GoldenHourattheTempleCampuss.png')" }}
     >
       <div className="hero-gradient-animate absolute inset-0 bg-gradient-to-r from-black/80 via-[#180a0f]/50 to-[#ac1e44]/25" />
       <div className="relative z-10 mx-auto flex min-h-[680px] w-full max-w-[1760px] flex-col items-start justify-center px-4 sm:px-6 lg:px-16">
@@ -48,7 +48,7 @@ export default function Hero() {
             />
           </a>
         </div> */}
-        <div className="mt-8 flex max-w-full flex-wrap gap-3">
+        <div id="app-downloads" className="mt-8 flex max-w-full scroll-mt-28 flex-wrap gap-3">
           <a
             className="transition-transform hover:scale-105"
             href="#"

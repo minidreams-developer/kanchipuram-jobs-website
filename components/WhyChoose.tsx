@@ -3,12 +3,13 @@
 import Image, { type StaticImageData } from "next/image";
 import { motion } from "framer-motion";
 
-import jobSeekerImage from "../app/assets/JobSeekers/Kanchipuram Careers_ Job Seekers and Recruiters.png";
-import recruiterImage from "../app/assets/Recutier/Kanchipuram Careers_ Job_Recruiters.png";
+import jobSeekerImage from "../app/assets/JobSeekers/Jobseeker.png";
+import recruiterImage from "../app/assets/Recutier/Recruiter.png";
 
 const audiences: Array<{ title: string; description: string; image: StaticImageData }> = [
-  { title: "Job Seekers", description: "Discover verified local jobs, build your profile, and apply with confidence from one simple app.", image: jobSeekerImage },
   { title: "Recruiters", description: "Post your openings, reach the right local talent, and manage applications without the paperwork.", image: recruiterImage },
+  { title: "Job Seekers", description: "Discover verified local jobs, build your profile, and apply with confidence from one simple app.", image: jobSeekerImage },
+  
 ];
 
 export default function WhyChoose() {

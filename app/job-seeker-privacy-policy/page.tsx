@@ -1,6 +1,7 @@
 
 import Link from "next/link";
 import Image from "next/image";
+import policyImage from "../assets/Allpolicy/Policies2.png";
 import Navbar from "../../components/Navbar";
 import Footer from "../../components/Footer";
 import MotionReveal from "../../components/MotionReveal";
@@ -15,11 +16,15 @@ export default function PrivacyPolicyPage() {
           <div className="mx-auto max-w-3xl overflow-hidden rounded-3xl bg-white shadow-sm">
 
             {/* Hero Section */}
-            <div className="relative h-40 overflow-hidden sm:h-52">
+            <div
+              className="relative overflow-hidden"
+              style={{ aspectRatio: `${policyImage.width} / ${policyImage.height}` }}
+            >
               <Image
-                src="/kanchipuram-jobs-hero.png"
+                src={policyImage}
                 alt="People finding opportunities with Kanchipuram Jobs"
                 fill
+                sizes="(max-width: 768px) 100vw, 768px"
                 className="object-cover"
               />
               <div className="absolute inset-0 bg-gradient-to-r from-[#24151a]/85 to-[#ac1e44]/25" />
