@@ -1,6 +1,7 @@
 "use client";
 
 import { FormEvent, useState } from "react";
+import { BsPeople } from "react-icons/bs";
 import { FiCheck, FiClock, FiMail, FiPhoneCall } from "react-icons/fi";
 
 export default function ContactForm() {
@@ -64,11 +65,21 @@ export default function ContactForm() {
           className="flex items-center gap-2 text-[#68636a] transition hover:text-[#ac1e44]"
         >
           <FiPhoneCall aria-hidden="true" className="shrink-0 text-[#ac1e44]" />
-          995294926
+           9952949296
         </a>
         <div className="flex items-start gap-2 text-[#68636a] sm:col-span-2">
           <FiClock aria-hidden="true" className="mt-0.5 shrink-0 text-[#ac1e44]" />
-          <span>Calling hours: Monday to Friday, 10:00 AM–5:00 PM</span>
+          <span>Call response & Email Support available  </span>
+
+            {/* <span>  Monday - Friday  | 10:00 AM - 05:00 PM</span> */}
+         
+        </div>
+         <div className="flex items-start gap-2 text-[#68636a] sm:col-span-2">
+          <BsPeople aria-hidden="true" className="mt-0.5 shrink-0 text-[#ac1e44]" />
+          {/* <span>Call response & Email Support available  </span> */}
+
+            <span>  Monday - Friday  | 10:00 AM - 05:00 PM</span>
+         
         </div>
       </div>
           <form onSubmit={submit} className="space-y-4">

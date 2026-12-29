@@ -57,7 +57,7 @@ export default function Footer() {
         {/* Copyright */}
         <div className="space-y-3 md:space-y-4">
           <span className="block font-medium text-white">
-            © 2026 Kanchipuram Jobs
+           Copyright @2026  Kanchipuramjobs.in
           </span>
 
           <span className="block">

@@ -429,7 +429,7 @@ export default function RefundPolicyPage() {
                     </p>
 
                     <p>
-                      <strong className="text-[#24151a]">Calling hours:</strong>{" "}
+                      <strong className="text-[#24151a]">Call response & Email Support available:</strong>{" "}
                       <a
                         href="mailto:support@kanchipuramjobs.in"
                         className="font-semibold text-[#AC1E44] hover:underline"

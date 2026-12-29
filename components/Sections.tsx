@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import { motion } from "framer-motion";
 import { useEffect, useState } from "react";
 import { FiArrowUpRight } from "react-icons/fi";
@@ -534,6 +535,13 @@ export function FaqSection() {
             className="h-full w-full object-contain object-center"
           />
         </div>
+        <Link
+          className="mt-5 inline-flex w-full max-w-[420px] items-center justify-center gap-2 rounded-lg bg-[#ac1e44] px-6 py-3.5 text-[15px] font-bold text-white transition hover:bg-[#891735]"
+          href="/#for-job-seekers"
+        >
+          Download App
+          <FiArrowUpRight size={18} aria-hidden="true" />
+        </Link>
       </div>
 
       <div className="border-t border-[#dfb9c5]">
